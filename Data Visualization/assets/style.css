@@ -1,0 +1,83 @@
+/* assets/style.css */
+
+/* Make the whole app background dark */
+body {
+    background-color: #222;
+    color: #eee;
+}
+
+/* Style the Dropdown menu itself */
+.Select-control, .Select--single .Select-control {
+    background-color: #333 !important;
+    border: 1px solid #555 !important;
+}
+
+/* Style the text inside the dropdown (selected value) */
+.Select-value-label, .Select-placeholder {
+    color: #eee !important;
+}
+
+/* Style the dropdown menu options */
+.Select-menu-outer {
+    background-color: #333 !important;
+    border: 1px solid #555 !important;
+}
+
+/* Style the options on hover */
+.Select-option:hover {
+    background-color: #555 !important;
+}
+
+/* Style the currently selected option */
+.Select-option.is-selected {
+    background-color: #444 !important;
+}
+
+/* Style the text of the options */
+.Select-option {
+    color: #eee;
+    background-color: #333;
+}
+
+/* Make the dcc.Graph component have a transparent background */
+.js-plotly-plot .plotly .main-svg {
+    background-color: transparent !important;
+}
+
+/* In assets/style.css */
+
+/* Hero Section Styling */
+.hero-container {
+    /* Uses one of the images you have in assets */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('/assets/clash_royale_wall_paper.webp');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Card Hover Effect */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5) !important;
+    border-color: var(--bs-primary) !important; /* Highlights border on hover */
+}
+
+/* --- OFF STATE (Not Checked) --- */
+.form-switch.dbc .form-check-input {
+  /* This is the color of the "track" when OFF */
+  background-color: #c4e1ff;
+  border-color: #69a2ce;
+}
+
+.form-switch.dbc .form-check-input:checked {
+  /* This is the color of the "track" when ON */
+  background-color: #a20ee1; /* Example: Your "Won" blue */
+  border-color: #77009b;
+  
+  /* The default "on" thumb is white, which is fine, so no need to change it. */
+}
